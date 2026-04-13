@@ -90,7 +90,7 @@ notebooklm auth check --test
 The MSIX edition of Claude Desktop reads its MCP config from:
 
 ```
-%LOCALAPPDATA%\Packages\Claude_pzs8sxrjxfjjc\LocalCache\Local\AnthropicClaude\claude_desktop_config.json
+%LOCALAPPDATA%\Packages\Claude_pzs8sxrjxfjjc\LocalCache\Roaming\Claude\claude_desktop_config.json
 ```
 
 Open that file (create it if it doesn't exist) and add the `notebooklm` entry
